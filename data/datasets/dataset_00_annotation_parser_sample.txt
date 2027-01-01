@@ -1,0 +1,8 @@
+# annotation pipeline v0.4 - chr1 locus batch
+  # rerun after repeat masking
+
+TX:ENST00000367770.8 1001 1450 exon CDS five_prime_UTR
+TX:ENST00000367771.3 2100 2299 exon ncRNA
+
+# low-confidence entry skipped downstream
+TX:ENST00000412345.1 3050 3849 exon CDS three_prime_UTR
