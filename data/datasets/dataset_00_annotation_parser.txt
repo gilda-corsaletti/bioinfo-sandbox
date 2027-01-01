@@ -1,0 +1,9 @@
+   # chr17 locus - edge-case validation batch
+	
+  TX:ENST00000370123.12 500 500 SNP exon Exon  
+# boundary check: span == 300 must be excluded from threshold sum
+TX:ENST00000370456.4 1200 1499 intron splice_donor INTRON
+TX:ENST00000370789.10 2000 2300 exon CDS five_prime_utr cds
+   
+TX:ENST00000370999.2 4000 4649 exon three_prime_UTR polyA_site
+# end of batch

@@ -22,3 +22,5 @@ htmlcov/
 # Données générées et brouillons locaux
 data/outputs/*
 !data/outputs/.gitkeep
+data/workings/*
+!data/workings/.gitkeep
