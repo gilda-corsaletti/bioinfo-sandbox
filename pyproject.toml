@@ -4,12 +4,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "bioinfo_sandbox"
-version = "0.1.0"
+version = "1.0.0"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE*", "data/datasets/LICENSE"]
 description = "Bioinformatics experimentation and tooling sandbox"
 requires-python = ">=3.12"
 
 [project.optional-dependencies]
-dev = ["pytest", "pytest-cov", "ruff", "mypy"]
+dev = ["pytest", "pytest-cov", "ruff", "mypy", "pip-licenses"]
 
 [tool.coverage.run]
 branch = true
@@ -17,6 +19,10 @@ source = ["bioinfo_sandbox"]
 
 [tool.coverage.report]
 show_missing = true
+exclude_lines = [
+    "pragma: no cover",
+    'if __name__ == "__main__":',
+]
 
 [tool.ruff]
 target-version = "py312"
